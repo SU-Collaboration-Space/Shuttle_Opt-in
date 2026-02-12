@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Shuttle Opt-in",
+  "version": "1.0.0",
+  "description": "Adds a context menu item on su.infotraq.com/servisler to opt-in for shuttle.",
+  "permissions": ["contextMenus", "scripting"],
+  "host_permissions": ["https://su.infotraq.com/servisler*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
